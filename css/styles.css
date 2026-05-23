@@ -1,0 +1,54 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  color: #222;
+}
+
+#root {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.app-title {
+  margin: 0 0 24px;
+}
+
+.film-list {
+  display: grid;
+  gap: 16px;
+}
+
+.film-card {
+  background: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.film-title {
+  margin: 0 0 10px;
+}
+
+.film-genre {
+  margin: 0 0 8px;
+  color: #666666;
+}
+
+.film-rating {
+  display: inline-block;
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+
+.film-watched {
+  margin: 0;
+  color: #0a7a2f;
+  font-weight: 700;
+}
